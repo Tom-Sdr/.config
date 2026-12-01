@@ -3,6 +3,7 @@
 !/gtk-3.0/settings.ini
 !/zsh/
 /zsh/.zcompdump
+/zsh/.zcompcache/
 !/tmux/
 !README.md
 
